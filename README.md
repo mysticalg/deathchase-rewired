@@ -32,3 +32,5 @@ ImageGen texture prompts are recorded in `texture-prompts.md`.
 ## Checks
 
 Run `npm test` for pavement/crossing routes, accelerating stunts, orbit recentering, gravity, and cumulative deformation/copy/reset checks.
+
+[Buy me a coffee](https://buymeacoffee.com/dhooksterm)
